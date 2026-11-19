@@ -380,9 +380,8 @@ def generic_frame_loop(
                 batch_size=batch_size,
                 final_logging=False
             )
-            if frame_itr != len(frames) - 2: # Not append last frame unless this batch is the last one
-                frame_batch = frame_batch[:-1]
-            frame_batches.append(frame_batch)
+            frame_batches.append(frame_batch[:-1])
+        frame_batches.append(frames[-1:].to(device="cpu", dtype=dtype))
         output_frames = torch.cat(frame_batches)
         print(f"Comfy-VFI done! {len(output_frames)} frames generated at resolution: {output_frames[0].shape}")
         return output_frames
