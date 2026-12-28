@@ -15,6 +15,7 @@ A custom node set for Video Frame Interpolation in ComfyUI.
 * IFUnet VFI
 * M2M VFI
 * RIFE VFI (4.0 - 4.9) (Note that option `fast_mode` won't do anything from v4.5+ as `contextnet` is removed)
+* RIFE VFI (rife.cpp) (RIFE 4.25 lite with Vulkan, for NVIDIA and AMD GPUs; needs the package `rife-cpp` 0.2.1 or newer)
 * FILM VFI
 * Sepconv VFI
 * AMT VFI
@@ -111,6 +112,8 @@ https://github.com/98mxr/IFUNet
   year={2022}
 }
 ```
+
+The node RIFE VFI (rife.cpp) uses [rife.cpp](https://github.com/playeriv65/rife.cpp) (Apache-2.0).
 
 ### FILM
 [Frame interpolation in PyTorch](https://github.com/dajes/frame-interpolation-pytorch)

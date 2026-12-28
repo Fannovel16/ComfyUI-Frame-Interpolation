@@ -11,6 +11,7 @@ from vfi_models.ifrnet import IFRNet_VFI
 from vfi_models.ifunet import IFUnet_VFI
 from vfi_models.m2m import M2M_VFI
 from vfi_models.rife import RIFE_VFI
+from vfi_models.rife_cpp import RIFE_CPP_VFI
 from vfi_models.sepconv import SepconvVFI
 from vfi_models.amt import AMT_VFI
 from vfi_models.film import FILM_VFI
@@ -29,6 +30,7 @@ NODE_CLASS_MAPPINGS = {
     "IFUnet VFI": IFUnet_VFI,
     "M2M VFI": M2M_VFI,
     "RIFE VFI": RIFE_VFI,
+    "RIFE VFI (rife.cpp)": RIFE_CPP_VFI,
     "Sepconv VFI": SepconvVFI,
     "AMT VFI": AMT_VFI,
     "FILM VFI": FILM_VFI,
