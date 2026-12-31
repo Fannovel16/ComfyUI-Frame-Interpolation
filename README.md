@@ -62,7 +62,7 @@ It is recommended to use LoadImages (LoadImagesFromDirectory) from [ComfyUI-Adva
 ## Example
 ### Simple workflow
 Workflow metadata isn't embeded
-Download these two images [anime0.png](./demo_frames/anime0.png) and [anime1.png](./demo_frames/anime0.png) and put them into a folder like `E:\test` in this image.
+Download these two images [anime0.png](./demo_frames/anime0.png) and [anime1.png](./demo_frames/anime1.png) and put them into a folder like `E:\test` in this image.
 ![](./example.png)
 
 ### Complex workflow
